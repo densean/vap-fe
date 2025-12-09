@@ -36,6 +36,6 @@ class PokemonsController < ApplicationController
   private
 
   def pokemon_params
-    params.require(:pokemon).permit(:name, :image_url, :type, :hp)
+    params.require(:pokemon).permit(:name, :image_url, :element_id, :hp)
   end
 end

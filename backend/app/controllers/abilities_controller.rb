@@ -36,6 +36,6 @@ class AbilitiesController < ApplicationController
   private
 
   def ability_params
-    params.require(:ability).permit(:name, :description, :power)
+    params.require(:ability).permit(:name, :description, :power, :pokemon_id)
   end
 end
